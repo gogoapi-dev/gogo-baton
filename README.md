@@ -51,7 +51,7 @@
 └────────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────────────────────────────────────────────┐
-│  Mode 2: Core SDK (`gogo-baton/core`, built into GogoStudio)       │
+│  Mode 2: Core SDK (`gogo-baton/core`, for GogoStudio & custom Agents) │
 │                                                                    │
 │  Human UI:   uiMessages[]    (infinite continuous thread, never    │
 │                               clears or jumps windows)             │
@@ -177,7 +177,7 @@ Below is the reproducible **offline 30-turn + 1 cold-cache break simulation** (`
 
 `gogo-baton` is MIT-licensed and maintained by [`gogoapi-dev`](https://github.com/gogoapi-dev):
 
-- **GogoStudio** — Native desktop AI coding workspace that embeds `gogo-baton/core` natively for full Infinite Thread + write-time spill + invisible epoch relay without ever typing `/clear`.
+- **GogoStudio** — Native desktop AI coding workspace (integrating `gogo-baton/core` in the upcoming release for full Infinite Thread + write-time spill + invisible epoch relay without ever typing `/clear`).
 - **GogoAPI** — Stable multi-model API gateway with prompt-cache header passthrough (verifiable directly with `gogo-baton doctor`).
 
 ## License
