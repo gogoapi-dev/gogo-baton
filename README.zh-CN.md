@@ -50,7 +50,7 @@
 └────────────────────────────────────────────────────────────────────┘
 
 ┌────────────────────────────────────────────────────────────────────┐
-│  模式 2：核心 SDK（`gogo-baton/core`，面向 GogoStudio 与自建 Agent） │
+│  模式 2：核心 SDK（`gogo-baton/core`，已原生内置于 GogoStudio v0.8.0） │
 │                                                                    │
 │  人类视图：uiMessages[]    （无限连续单对话，永不清屏、永不换窗）     │
 │  模型帧：  epochContext[]  （热缓存期旧前缀字节不可变                │
@@ -175,7 +175,7 @@ const req = thread.prepareModelRequest();
 
 `gogo-baton` 采用 MIT 协议开源，由 [`gogoapi-dev`](https://github.com/gogoapi-dev) 维护：
 
-- **GogoStudio** — 原生桌面端 AI 编程工作台（即将集成 `gogo-baton/core` 引擎，提供「UI 永不换窗 + 全工具写入落盘截断 + 零 `/clear` 隐形换棒」原生体验）。
+- **GogoStudio（`v0.8.0+`）** — 原生桌面端 AI 编程工作台，已原生内置 `gogo-baton/core` 引擎（主进程仅净增 `27.7 KB`、0 外部依赖），开箱即享「UI 永不换窗 + 全工具写入落盘截断 + 零 `/clear` 隐形换棒」。
 - **GogoAPI** — 稳定透传原生 Prompt Cache 的多模型 API 网关（可直接用 `gogo-baton doctor` 实测验证缓存命中）。
 
 ## 开源协议
