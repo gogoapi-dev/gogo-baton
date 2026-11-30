@@ -1,0 +1,8 @@
+node_modules/
+dist/
+HANDOFF.md
+.DS_Store
+*.log
+*.tmp
+.env
+.env.*

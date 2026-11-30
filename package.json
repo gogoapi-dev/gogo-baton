@@ -1,0 +1,64 @@
+{
+  "name": "gogo-baton",
+  "version": "0.1.0",
+  "description": "Zero-dependency context baton & prompt cache guard SDK and Claude Code hooks. Infinite thread, invisible epoch relay, zero telemetry.",
+  "license": "MIT",
+  "author": "GogoAPI <hi@gogoapi.dev>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gogoapi-dev/gogo-baton.git"
+  },
+  "homepage": "https://github.com/gogoapi-dev/gogo-baton#readme",
+  "bugs": {
+    "url": "https://github.com/gogoapi-dev/gogo-baton/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "prompt-cache",
+    "context-management",
+    "ai-agent",
+    "llm-sdk",
+    "gogostudio",
+    "gogo-baton"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "./dist/packages/core/index.js",
+  "types": "./dist/packages/core/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/packages/core/index.d.ts",
+      "import": "./dist/packages/core/index.js"
+    },
+    "./core": {
+      "types": "./dist/packages/core/index.d.ts",
+      "import": "./dist/packages/core/index.js"
+    },
+    "./claude-code": {
+      "types": "./dist/packages/adapters/claude-code/index.d.ts",
+      "import": "./dist/packages/adapters/claude-code/index.js"
+    }
+  },
+  "bin": {
+    "gogo-baton": "./dist/packages/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
