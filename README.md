@@ -1,10 +1,30 @@
-# gogo-baton
+<div align="center">
+  <img src="./assets/icon.svg" width="84" height="84" alt="gogo-baton" />
+  <h1>gogo-baton</h1>
+  <p><strong>Zero-dependency prompt cache guard &amp; context baton engine for Claude Code CLI and Agent SDKs.</strong></p>
+  <p><em>Stop paying full cold-cache rewrites after 5m/1h idle, audit if your relay silently eats Prompt Cache, and relay seamlessly across <code>/clear</code> — 0 dependencies, 0 <code>fetch()</code>, 0 telemetry, 0 local proxy ports.</em></p>
 
-[中文文档](./README.zh-CN.md)
+  <p>
+    <strong>English</strong> ·
+    <a href="./README.zh-CN.md">简体中文</a> ·
+    <a href="https://www.npmjs.com/package/gogo-baton">npm</a> ·
+    <a href="https://github.com/gogoapi-dev/gogostudio">GogoStudio</a> ·
+    <a href="https://gogoapi.dev">GogoAPI</a>
+  </p>
 
-**Zero-dependency prompt cache guard & context baton engine — for Claude Code CLI and Agent SDKs.**
+  <p>
+    <a href="https://www.npmjs.com/package/gogo-baton"><img src="https://img.shields.io/npm/v/gogo-baton?color=BE3B28&label=npm" alt="npm version" /></a>
+    <img src="https://img.shields.io/badge/dependencies-0-16A34A" alt="0 dependencies" />
+    <img src="https://img.shields.io/badge/network%20calls-0%20fetch()%20%C2%B7%200%20proxy-0F766E" alt="0 fetch 0 proxy" />
+    <img src="https://img.shields.io/badge/node-%3E%3D20.0.0-2563EB" alt="Node >= 20" />
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-7C3AED" alt="MIT License" /></a>
+  </p>
 
-Stop paying full cold-cache rewrites when you step away for 6 minutes (API key 5m TTL) or 65 minutes (1h TTL), stop losing hard file/error anchors across `/clear` and `/compact`, and audit whether your API relay is silently stripping prompt cache headers.
+  <br />
+  <img src="./assets/hero-doctor.png" width="100%" alt="gogo-baton doctor relay audit and cold-cache quote shield" />
+</div>
+
+---
 
 - **0 runtime dependencies** (`dependencies: {}`)
 - **0 network calls / 0 `fetch()` in v0.1** (verified by automated redline tests)

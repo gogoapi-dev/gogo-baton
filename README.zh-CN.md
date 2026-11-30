@@ -1,10 +1,30 @@
-# gogo-baton
+<div align="center">
+  <img src="./assets/icon.svg" width="84" height="84" alt="gogo-baton" />
+  <h1>gogo-baton</h1>
+  <p><strong>零依赖 Prompt Cache 防刺客护盾与上下文接力棒引擎（Claude Code CLI + Agent 核心 SDK）</strong></p>
+  <p><em>告别离开 6 分钟（API Key 5m）或 65 分钟（1h）回来一句修改触发 240K+ 冷缓存重写；一行 <code>npx gogo-baton doctor</code> 测出你的中转有没有暗吞缓存 —— 0 依赖、0 <code>fetch()</code>、0 遥测、0 本地反代端口。</em></p>
 
-[English](./README.md)
+  <p>
+    <a href="./README.md">English</a> ·
+    <strong>简体中文</strong> ·
+    <a href="https://www.npmjs.com/package/gogo-baton">npm</a> ·
+    <a href="https://github.com/gogoapi-dev/gogostudio">GogoStudio</a> ·
+    <a href="https://gogoapi.dev">GogoAPI</a>
+  </p>
 
-**零依赖 Prompt Cache 护盾与上下文接力棒引擎 —— 开箱适配 Claude Code CLI，同时提供可嵌入桌面端的 TypeScript 核心 SDK。**
+  <p>
+    <a href="https://www.npmjs.com/package/gogo-baton"><img src="https://img.shields.io/npm/v/gogo-baton?color=BE3B28&label=npm" alt="npm version" /></a>
+    <img src="https://img.shields.io/badge/运行时依赖-0-16A34A" alt="0 依赖" />
+    <img src="https://img.shields.io/badge/隐私审计-0%20fetch()%20%C2%B7%200%20反代-0F766E" alt="0 fetch 0 反代" />
+    <img src="https://img.shields.io/badge/Node-%3E%3D20.0.0-2563EB" alt="Node >= 20" />
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED" alt="MIT License" /></a>
+  </p>
 
-告别「离开 6 分钟（API Key 5m TTL）或 65 分钟（1h TTL）回来一句简单修改，触发 240K+ 冷缓存全量重写烧穿钱包」、告别 `/clear` / `/compact` 后上下文失忆，并内置 `gogo-baton doctor` 一键体检你的中转/号池有没有暗中吞掉 Prompt Cache。
+  <br />
+  <img src="./assets/hero-doctor.png" width="100%" alt="gogo-baton doctor 中转缓存体检与冷缓存报价护盾" />
+</div>
+
+---
 
 - **0 运行时依赖**（`dependencies: {}`）
 - **0 网络外发 / v0.1 全仓 0 `fetch()`**（由自动化静态红线测试强制守护）
