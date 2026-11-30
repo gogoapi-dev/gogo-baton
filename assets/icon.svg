@@ -5,11 +5,11 @@
       <stop offset="100%" stop-color="#A82D1C"/>
     </linearGradient>
   </defs>
+  <!-- Terracotta squircle matching GogoStudio family -->
   <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)"/>
-  <rect x="6.75" y="6.75" width="114.5" height="114.5" rx="27.25" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
-  <!-- Minimalist relay baton + forward chevron -->
-  <path d="M36 84L76 44" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
-  <path d="M62 44H86V68" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="36" cy="84" r="6.5" fill="#FDE047"/>
-  <circle cx="88" cy="84" r="5" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="6.75" y="6.75" width="114.5" height="114.5" rx="27.25" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Pure-white geometric Relay Chevrons (exact center 64,64: previous epoch -> fresh epoch) -->
+  <path d="M36 40L60 64L36 88" stroke="#FFFFFF" stroke-opacity="0.46" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M68 40L92 64L68 88" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
