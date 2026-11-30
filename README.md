@@ -18,6 +18,7 @@
     <img src="https://img.shields.io/badge/network%20calls-0%20fetch()%20%C2%B7%200%20proxy-0F766E" alt="0 fetch 0 proxy" />
     <img src="https://img.shields.io/badge/node-%3E%3D20.0.0-2563EB" alt="Node >= 20" />
     <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-7C3AED" alt="MIT License" /></a>
+    <a href="https://linux.do"><img src="https://img.shields.io/badge/Community-LINUX%20DO-1E293B" alt="LINUX DO Community" /></a>
   </p>
 
   <br />
@@ -179,6 +180,10 @@ Below is the reproducible **offline 30-turn + 1 cold-cache break simulation** (`
 
 - **GogoStudio (`v0.8.0+`)** — Native desktop AI coding workspace with `gogo-baton/core` built in natively (`+27.7 KB`, 0 external deps) for full Infinite Thread + write-time spill + invisible epoch relay without ever typing `/clear`.
 - **GogoAPI** — Stable multi-model API gateway with prompt-cache header passthrough (verifiable directly with `gogo-baton doctor`).
+
+## Community & Acknowledgments
+
+This project acknowledges and supports the open-source sharing spirit of the [LINUX DO](https://linux.do) community. Discussions, feedback, and pull requests from fellow developers are warmly welcome.
 
 ## License
 

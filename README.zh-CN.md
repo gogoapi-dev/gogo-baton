@@ -18,6 +18,7 @@
     <img src="https://img.shields.io/badge/隐私审计-0%20fetch()%20%C2%B7%200%20反代-0F766E" alt="0 fetch 0 反代" />
     <img src="https://img.shields.io/badge/Node-%3E%3D20.0.0-2563EB" alt="Node >= 20" />
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-7C3AED" alt="MIT License" /></a>
+    <a href="https://linux.do"><img src="https://img.shields.io/badge/Community-LINUX%20DO-1E293B" alt="LINUX DO 社区" /></a>
   </p>
 
   <br />
@@ -177,6 +178,10 @@ const req = thread.prepareModelRequest();
 
 - **GogoStudio（`v0.8.0+`）** — 原生桌面端 AI 编程工作台，已原生内置 `gogo-baton/core` 引擎（主进程仅净增 `27.7 KB`、0 外部依赖），开箱即享「UI 永不换窗 + 全工具写入落盘截断 + 零 `/clear` 隐形换棒」。
 - **GogoAPI** — 稳定透传原生 Prompt Cache 的多模型 API 网关（可直接用 `gogo-baton doctor` 实测验证缓存命中）。
+
+## 社区与致谢
+
+本项目链接并认可 [LINUX DO](https://linux.do) 社区的开源分享与技术交流精神，欢迎各位佬友体验、提 Issue 或提交 PR 共建。
 
 ## 开源协议
 
